@@ -8,6 +8,19 @@ The original code was written for use with a 320X240 display. Because the HX8357
 Extending the graphics to fit the screen meant that a great deal of the "Barrel" and "Mario" movement code had to be modified. <br/>Keeping the Barrels in line and rebuilding the schaffolding was quite a chore and made me appreciate all of the work done by the original author (TechKiwiGadgets). Be sure to visit his "Instructable" at:<br/>
 https://www.instructables.com/id/Retro-Pac-Man-Clock/  
 <br /><br />
+The differences between this clock and TechKiwiGadgets clock:
+- There are no alarm functions
+- You can only watch the game. There is no interaction.
+- Mario never jumps
+- Mario always wins.
+- Mario scores by simply touching a barrel
+- Mario scores by saving princess Pauline
+- Kong never scores.
+- Kong never wins.
+- No touch screen.
+- 480 X 320 TFT (instead of 320 X 240)
+- Larger font
+- The setup screen does not fill the screen<br /><br />
 The first photo shows the clock with RTC module and buttons. The red button is the "Setup / Select" button. You use this button to enter setup mode.
 <br /><br />
 ![Client Photo](https://github.com/bonnette/Pac_Clock/blob/master/photos/pac_clock_btn.jpg)
