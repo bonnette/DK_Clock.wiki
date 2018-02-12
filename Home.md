@@ -19,7 +19,6 @@ The differences between this clock and TechKiwiGadgets clock:
 - Kong never wins.
 - No touch screen.
 - 480 X 320 TFT (instead of 320 X 240)
-- Larger font
 - The setup screen does not fill the screen<br /><br />
 The first photo shows the clock with RTC module and buttons. The red button is the "Setup / Select" button. You use this button to enter setup mode.
 <br /><br />
